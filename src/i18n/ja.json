@@ -1,0 +1,23 @@
+{
+  "common": {
+    "yes": "はい",
+    "no": "いいえ",
+    "error": "エラーが発生しました。",
+    "noPermission": "権限がありません。",
+    "cooldown": "待って！{seconds}秒後にもう一度。",
+    "maintenance": "メンテナンス中です。",
+    "botOnly": "ボットオーナー専用コマンドです。",
+    "guildOnly": "サーバー内でのみ使用できます。"
+  },
+  "ping": {
+    "response": "ポン！ {ms}ms"
+  },
+  "uptime": {
+    "response": "稼働時間: {uptime}"
+  },
+  "reload": {
+    "config": "設定を再読み込みしました。",
+    "modules": "モジュールを再読み込みしました。",
+    "commands": "コマンドを再読み込みしました。"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "error": "Something went wrong.",
+    "noPermission": "You don't have permission to do that.",
+    "cooldown": "Slow down! Try again in {seconds}s.",
+    "maintenance": "Bot is in maintenance mode. Back soon.",
+    "botOnly": "That command is bot-owner only.",
+    "guildOnly": "This command only works in servers."
+  },
+  "ping": {
+    "response": "Pong! {ms}ms"
+  },
+  "uptime": {
+    "response": "Uptime: {uptime}"
+  },
+  "reload": {
+    "config": "Config reloaded.",
+    "modules": "Modules reloaded.",
+    "commands": "Commands reloaded."
+  }
+}

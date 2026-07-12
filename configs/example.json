@@ -1,0 +1,71 @@
+{
+  "id": "alpha",
+  "prefix": "!",
+  "language": "en",
+  "timezone": "Asia/Tokyo",
+  "colors": {
+    "primary": "blue",
+    "success": "green",
+    "warning": "yellow",
+    "error": "red",
+    "info": "cyan"
+  },
+  "owners": ["1322627717304156160"],
+  "admins": [],
+  "activity": {
+    "type": "Playing",
+    "text": "{guilds} servers | {ping}ms",
+    "refreshMs": 60000
+  },
+  "status": "online",
+  "modules": {
+    "admin": true,
+    "moderation": true,
+    "logging": true,
+    "welcome": true,
+    "reactionRoles": true,
+    "utility": true,
+    "tickets": true,
+    "giveaways": true,
+    "levels": true,
+    "economy": true,
+    "games": true,
+    "fun": true,
+    "music": true,
+    "developer": true,
+    "counters": true,
+    "messaging": true,
+    "verification": true,
+    "counting": true
+  },
+  "permissions": {
+    "serverWhitelist": [],
+    "serverBlacklist": [],
+    "userBlacklist": [],
+    "channelRestrictions": {},
+    "categoryRestrictions": {}
+  },
+  "database": {
+    "driver": "sqlite",
+    "path": "data/alpha.db"
+  },
+  "python": {
+    "enabled": false,
+    "url": "http://127.0.0.1:8787"
+  },
+  "lavalink": {
+    "host": "localhost",
+    "port": 2333,
+    "password": "youshallnotpass"
+  },
+  "logging": {
+    "level": "info",
+    "channelId": null
+  },
+  "maintenance": false,
+  "commands": {
+    "slashOnly": true,
+    "groupByModule": true,
+    "guildIds": []
+  }
+}
