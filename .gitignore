@@ -12,3 +12,4 @@ python/.venv/
 .vitest/
 configs/*
 !configs/example.json
+.github/
